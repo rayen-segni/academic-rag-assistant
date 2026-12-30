@@ -26,14 +26,14 @@ This system automates end-to-end document ingestion (supporting `.txt`, `.md`, a
 ## Tech Stack & Dependencies
 
 ### Framework & Runtime
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-2C3E50?style=for-the-badge&logo=gunicorn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.170.3-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-0.58.0-2C3E50?style=for-the-badge&logo=gunicorn&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.14+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
+![uv](https://img.shields.io/badge/uv-0.14.0-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
 
 ### Database & Migrations
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-extension-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-0.8.7-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![psycopg](https://img.shields.io/badge/psycopg-v3%20async%20binary-4169E1?style=for-the-badge&logo=python&logoColor=white)
 ![Alembic](https://img.shields.io/badge/Alembic-migrations-6BA539?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 
@@ -41,19 +41,19 @@ This system automates end-to-end document ingestion (supporting `.txt`, `.md`, a
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![nomic-embed-text](https://img.shields.io/badge/nomic--embed--text-latest-4B5563?style=for-the-badge)
 ![qwen2.5](https://img.shields.io/badge/qwen2.5-0.5b-615CED?style=for-the-badge)
-![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-ms--marco--MiniLM--L6--v2-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-6.3.0-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Document Processing & Tokenization
-![pypdf](https://img.shields.io/badge/pypdf-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)
-![BeautifulSoup4](https://img.shields.io/badge/beautifulsoup4-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
+![pypdf](https://img.shields.io/badge/pypdf-7.4.2-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)
+![BeautifulSoup4](https://img.shields.io/badge/beautifulsoup4-4.15.0-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![tiktoken](https://img.shields.io/badge/tiktoken-cl100k__base-412991?style=for-the-badge&logo=openai&logoColor=white)
+![tiktoken](https://img.shields.io/badge/tiktoken-0.14.0-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ### Validation, HTTP & CLI
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![pydantic-settings](https://img.shields.io/badge/pydantic--settings-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
-![httpx](https://img.shields.io/badge/httpx-181717?style=for-the-badge&logo=python&logoColor=white)
-![Rich](https://img.shields.io/badge/Rich-Terminal%20UI-C93C37?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-2.14.4-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![pydantic-settings](https://img.shields.io/badge/pydantic--settings-2.16.3-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![httpx](https://img.shields.io/badge/httpx-0.29.0-181717?style=for-the-badge&logo=python&logoColor=white)
+![Rich](https://img.shields.io/badge/Rich-15.0.0-C93C37?style=for-the-badge&logo=gnometerminal&logoColor=white)
 
 ---
 
